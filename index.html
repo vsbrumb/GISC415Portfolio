@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanessa Bastos - Spatial Data Scientist</title>
+    <style>
+        /* Reset & basic styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f8ff; /* Light blue background */
+            color: #333;
+        }
+
+        a {
+            color: #1e90ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #1e3f66;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 2rem;
+        }
+
+        section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #1e90ff;
+            display: inline-block;
+            padding-bottom: 0.3rem;
+            color: #1e3f66;
+        }
+
+        /* Projects */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .project-card h3 {
+            margin-bottom: 0.5rem;
+            color: #1e3f66;
+        }
+
+        /* Social links */
+        .social-links {
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            margin: 0 1rem;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            color: #888;
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+            margin-top: 3rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Vanessa Bastos</h1>
+            <p>Spatial Data Scientist</p>
+        </header>
+
+        <!-- About Me -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                The core focus of my research is on spatial data science and the development of new spatiotemporal modelling techniques to address problems of a geographical nature using big data (e.g., location-based services, transactional records, social media, and GPS tracking). These datasets can be used to study patterns of individual behaviour, which when combined with other sources of data (i.e., data fusion), can lead to a fuller understanding of the dynamics of human activity at the population level, particularly in urban areas. Most interestingly, investigating the dynamics of human activities also allows deepening the comprehension of modern global concerns, such as climate changes, pandemics, traffic intensity, human mobility and accessibility to services, natural hazards and migration, and spatial inequalities.
+            </p>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Project 1</h3>
+                    <p>Brief description of your first project.</p>
+                    <a href="#" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Project 2</h3>
+                    <p>Brief description of your second project.</p>
+                    <a href="#" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Project 3</h3>
+                    <p>Brief description of your third project.</p>
+                    <a href="#" target="_blank">View Project</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="social-links">
+                <a href="https://github.com/vsbrumb" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/vsbrumb/" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2025 Vanessa Bastos. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
